@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+data/attendance.db
+data/attendance.db-wal
+data/attendance.db-shm
+data/model.yml
+data/labels.json
+data/faces/*
+!data/faces/.gitkeep

@@ -1,0 +1,35 @@
+{% extends "base.html" %}
+{% block title %}Attendance{% endblock %}
+{% block content %}
+
+<div class="panel">
+  <div class="page-head">
+    <div>
+      <h2>Attendance Records</h2>
+      <p>Filter by date or view the complete history.</p>
+    </div>
+    <div class="form-row" style="align-items:flex-end;">
+      <div class="field">
+        <label>Date</label>
+        <input type="date" id="dateFilter">
+      </div>
+      <button class="btn btn-outline" id="btnToday">Today</button>
+      <button class="btn btn-outline" id="btnAll">All Records</button>
+    </div>
+  </div>
+  <div class="table-wrap">
+    <table class="data-table">
+      <thead>
+        <tr><th>#</th><th>Name</th><th>Roll No</th><th>Date</th><th>Time</th><th>Status</th></tr>
+      </thead>
+      <tbody id="attBody">
+        <tr><td colspan="6" style="text-align:center;color:var(--muted);padding:24px;">Loading...</td></tr>
+      </tbody>
+    </table>
+  </div>
+</div>
+
+{% endblock %}
+{% block extra_js %}
+<script src="/static/js/attendance.js"></script>
+{% endblock %}

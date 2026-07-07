@@ -1,0 +1,22 @@
+{% extends "base.html" %}
+{% block title %}Settings{% endblock %}
+{% block content %}
+
+<div class="panel">
+  <div class="panel-head"><h2>System Information</h2></div>
+  <div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;font-size:14px;">
+    <div><strong>Recognition engine:</strong> OpenCV LBPH Face Recognizer</div>
+    <div><strong>Face detection:</strong> Haar Cascade (frontalface_alt2)</div>
+    <div><strong>Database:</strong> SQLite (data/attendance.db)</div>
+    <div><strong>Match threshold:</strong> Confidence distance ≤ 75 (lower = better match)</div>
+  </div>
+  <hr style="border:none;border-top:1px solid var(--border);margin:20px 0;">
+  <p style="color:var(--muted);font-size:13.5px;line-height:1.7;">
+    To recognize a student, first add them on the Students page, capture 15–20 face
+    samples on the Face Register page from a few angles/expressions, then click
+    "Train Model Now". After training, the Dashboard's Live Camera can recognize them
+    and automatically mark attendance once per day.
+  </p>
+</div>
+
+{% endblock %}
